@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>recipe card</title>
+    <style>
+      body {
+        background-color: #f5f5f5;
+        font-family: Arial, sans-serif;
+        padding: 20px
+      }
+
+      .recipe-card {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .recipe-image {
+        width: 100%;
+        height: 300px;
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 80px;
+      }
+
+      .recipe-content {
+        padding: 30px;
+      }
+
+      h1 {
+        color:  #333;
+        margin-bottom: 10px;
+      }
+
+      .recipe-info {
+        color: #666;
+        margin-bottom: 20px;
+        font-size: 14px;
+      }
+
+      .recipe-info span {
+        margin-right: 15px;
+      }
+
+      h2, h3 {
+        color: #f5576c;
+        margin-top: 25px;
+        margin-bottom: 15px;
+        font-size: 20px;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      ol {
+        padding-left: 20px;
+      }
+
+      li {
+        margin-bottom: 8px;
+        line-height: 1.6;
+      }
+
+      ol li {
+        margin-bottom: 15px;
+      }
+
+      .tip-box {
+        background-color: #fff3cd;
+        border-left: 4px solid #ffc107;
+        padding: 15px;
+        margin-top: 20px;
+        border-radius: 5px;
+      }
+
+      .tip-box strong {
+        color: #856404;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="recipe-card">
+      <div class="recipe-image">🍝</div>
+      <div class="recipe-content">
+        <h1>Spaghetti Carbonara</h1>
+        <div class="recipe-info">
+          <span>⏱️ Prep: 10 mins</span>
+          <span>🍳 Cook: 15 mins</span>
+          <span>👥 Serves: 4</span>
+        </div>
+
+        <p>
+          A Classic Italian pasta dish made with eggs, cheese, bacon, and black
+          <br />
+          pepper. Simple, delicious, and ready in under 30 minutes!
+        </p>
+
+        <h2>Ingredients</h2>
+        <ul>
+            <li>400g spaghetti</li>
+            <li>200g bacon or pancetta</li>
+            <li>4 large eggs</li>
+            <li>100g parmesan cheese, grated</li>
+            <li>2 cloves garlic, minced</li>
+            <li>Salt and black pepper to taste</li>
+            <li>Fresh parsley for garnish</li>
+        </ul>
+
+        <h3>Instructions</h3>
+        <ol>
+          <li>Bring a large pot of salted water to boil and cook spaghetti according <br> to package directions.</li> 
+          <li>While pasta cooks, fry the bacon in a large pan until crispy. Add <br>minced garlic and cook for 1 minute.</li> 
+          <li>In a bowl, whisk together eggs and grated Parmesan cheese.</li> 
+          <li>Drain the pasta, saving 1 cup of pasta water. Add pasta to the pan <br> with bacon.</li> 
+          <li>Remove pan from heat. Quickly stir in the egg mixture, adding pasta <br> water little by little until creamy.</li> 
+          <li>Season with black pepper, garnish with parsley, and serve <br> immediately!</li>
+        </ol>
+
+        <div class="tip-box">
+          <strong>💡 Chef's Tip:</strong> The key is to add the egg mixture off the heat to  <br> prevent scrambling. The residual heat will cook the eggs perfectly!
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
